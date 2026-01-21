@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">矿山离网通讯</string>
+    <string name="nearby_channel_name">离网会话</string>
+    <string name="nearby_channel_description">保持离网会话在后台运行</string>
+    <string name="nearby_notification_title">离网会话进行中</string>
+    <string name="nearby_notification_body">正在保持附近连接就绪</string>
+</resources>
